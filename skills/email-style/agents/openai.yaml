@@ -1,0 +1,4 @@
+interface:
+  display_name: "Arthur Email Style"
+  short_description: "Direct, polished emails in Arthur's voice"
+  default_prompt: "Use $email-style to draft this email in Arthur's voice."

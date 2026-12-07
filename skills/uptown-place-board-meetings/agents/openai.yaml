@@ -1,0 +1,4 @@
+interface:
+  display_name: "Uptown Place Board Meetings"
+  short_description: "Prepare concise HOA board decision notes"
+  default_prompt: "Use $uptown-place-board-meetings to prepare my next Uptown Place HOA board meeting notes."
